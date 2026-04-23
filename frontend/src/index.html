@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo DevSecOps ZAP</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section id="login-view" class="panel">
+        <h1>Demo DevSecOps</h1>
+        <p class="muted">Aplicación local mínima para análisis con OWASP ZAP.</p>
+
+        <form id="login-form" class="form">
+          <label>
+            Usuario
+            <input id="username" name="username" value="demo" autocomplete="username" />
+          </label>
+          <label>
+            Contraseña
+            <input id="password" name="password" type="password" value="demo123" autocomplete="current-password" />
+          </label>
+          <button type="submit">Entrar</button>
+        </form>
+
+        <p id="login-error" class="error" role="alert"></p>
+      </section>
+
+      <section id="dashboard-view" class="panel hidden">
+        <header class="topbar">
+          <div>
+            <h1>Dashboard</h1>
+            <p id="profile" class="muted"></p>
+          </div>
+          <button id="logout-button" class="secondary" type="button">Salir</button>
+        </header>
+
+        <form id="comment-form" class="form">
+          <label>
+            Nueva nota
+            <textarea id="comment-content" rows="3" placeholder="Escribe una nota corta..."></textarea>
+          </label>
+          <button type="submit">Guardar nota</button>
+        </form>
+
+        <h2>Mis notas</h2>
+        <ul id="comments-list" class="comments"></ul>
+        <p id="dashboard-error" class="error" role="alert"></p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
